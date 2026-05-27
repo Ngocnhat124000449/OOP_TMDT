@@ -1,0 +1,220 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Factories.CBoTaoSanPham" Collapsed="true">
+    <Position X="13.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Factories\CBoTaoSanPham.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Models.CChiTietDonHang" Collapsed="true">
+    <Position X="9.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAAAABAAAAAAACAAAAAAAAAAAEAIgAEAAABAggAAAA=</HashCode>
+      <FileName>Models\CChiTietDonHang.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Models.CChiTietPhiGiaoHang" Collapsed="true">
+    <Position X="11.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAACAAAAAgAQAAAAAAQAAABAAAAABAAgBCBAAAEAA=</HashCode>
+      <FileName>Models\CChiTietPhiGiaoHang.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Models.CDiaChiGiaoHang" Collapsed="true">
+    <Position X="13.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAAAAAAAABEAAAAAAAAEAAAAAAAAAAAAAAQAAAAEAA=</HashCode>
+      <FileName>Models\CDiaChiGiaoHang.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Models.CDonHang" Collapsed="true">
+    <Position X="15" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAjAAABAAAAEBBAAAACAAEAABAgAAAAAAAAEAFA=</HashCode>
+      <FileName>Models\CDonHang.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Models.CKichThuocHangHoa" Collapsed="true">
+    <Position X="15" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAIAAEAAEAAAAAAAAAAAAAAQAAAA=</HashCode>
+      <FileName>Models\CKichThuocHangHoa.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Models.CKhachHang" Collapsed="true">
+    <Position X="16.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAAAAAAAAAAAAAQAAABAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\CKhachHang.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Models.CSanPham" Collapsed="true">
+    <Position X="3.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EiEAIAIQAAAAGAiAAIgCAAAIAAEAIAAAACAAAAABAAA=</HashCode>
+      <FileName>Models\CSanPham.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Models.CSanPhamCongKenh" Collapsed="true">
+    <Position X="5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAEAIAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\CSanPhamCongKenh.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Models.CSanPhamDeVo" Collapsed="true">
+    <Position X="7.25" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAEAIAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\CSanPhamDeVo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Models.CSanPhamDienTu" Collapsed="true">
+    <Position X="0.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAAAAAAAAAAAAAAAAAAAAAAAEAIAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\CSanPhamDienTu.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Models.CSanPhamThuong" Collapsed="true">
+    <Position X="2.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAEAIAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\CSanPhamThuong.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Models.CThongTinGiaoHang" Collapsed="true">
+    <Position X="11.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAAAAAABAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\CThongTinGiaoHang.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Models.CThueVat" Collapsed="true">
+    <Position X="13.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAACAAAAAAAAAAAiAAAAAAAAAAA=</HashCode>
+      <FileName>Models\CThueVat.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Models.CVungGiaoHang" Collapsed="true">
+    <Position X="15" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAEAAAAAAAAAACAAAAAAAAAgAACAAAAAAA=</HashCode>
+      <FileName>Models\CVungGiaoHang.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Services.CBangGiaVanChuyen" Collapsed="true">
+    <Position X="11.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQAIAAAAAAAAAAAAAAAAAAAAAgAIAAAAAAA=</HashCode>
+      <FileName>Services\CBangGiaVanChuyen.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Services.CBoTinhPhiGiaoHang" Collapsed="true">
+    <Position X="15" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAA=</HashCode>
+      <FileName>Services\CBoTinhPhiGiaoHang.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Services.CBoTraCuuVungGiaoHang" Collapsed="true">
+    <Position X="16.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQAAAAAAAAAAAJgAAAAAAAAAAAAAAAAAAABACA=</HashCode>
+      <FileName>Services\CBoTraCuuVungGiaoHang.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Services.CExcelSanPhamDataSource" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="16.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAQEAAAQAAAAEQAAAAgAgBAAAAAAAA=</HashCode>
+      <FileName>Services\CExcelSanPhamDataSource.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Services.CPdfHoaDonExporter" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="9.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAIEBACAAAAAEAAAAAgAAIAAAABAAAAAAgAAAAQBAA=</HashCode>
+      <FileName>Services\CPdfHoaDonExporter.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Strategies.CGiaoHangNoiThanhHaiGio" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="9.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgAAAEAAAAAAAAAAAAAAAAAQAAAAAAAAA=</HashCode>
+      <FileName>Strategies\CGiaoHangNoiThanhHaiGio.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Strategies.CGiaoHangNhanh" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="11.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgAAAEAAAAAAAAAAAAAAAAAQAAAAAAAAA=</HashCode>
+      <FileName>Strategies\CGiaoHangNhanh.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.Strategies.CGiaoHangThuong" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="13.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgAAAEAAAAAAAAAAAAAAAAAQAAAAAAAAA=</HashCode>
+      <FileName>Strategies\CGiaoHangThuong.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.App" Collapsed="true">
+    <Position X="9.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>App.xaml.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_MasterAlone_WPF_Upgrade.MainWindow" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="16.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAKABAKECCkACMBhAARBQOAAAAgBCBBICgIAigAAAAA=</HashCode>
+      <FileName>MainWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Interface Name="OOP_MasterAlone_WPF_Upgrade.Services.IHoaDonExporter" Collapsed="true">
+    <Position X="9.75" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAA=</HashCode>
+      <FileName>Services\IHoaDonExporter.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="OOP_MasterAlone_WPF_Upgrade.Services.ISanPhamDataSource" Collapsed="true">
+    <Position X="13.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAQAAAAAAAAAEAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Services\ISanPhamDataSource.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="OOP_MasterAlone_WPF_Upgrade.Strategies.IPhuongThucGiaoHang" Collapsed="true">
+    <Position X="11.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAA=</HashCode>
+      <FileName>Strategies\IPhuongThucGiaoHang.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Enum Name="OOP_MasterAlone_WPF_Upgrade.Enums.ELoaiSanPham" Collapsed="true">
+    <Position X="9.75" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEgAAAAAAAAgAAAAAAAAAAAAAAAAAAAAEAAAAAAA=</HashCode>
+      <FileName>Enums\ELoaiSanPham.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="OOP_MasterAlone_WPF_Upgrade.Enums.EMaVungGiaoHang" Collapsed="true">
+    <Position X="11.5" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAsAEAAAA=</HashCode>
+      <FileName>Enums\EMaVungGiaoHang.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
